@@ -29,13 +29,13 @@ As shown in the above screenshot, this is the login page for the admin portal.
 
 A screenshot indicating the message from the server if the user hits on a different page when there is no valid token is displayed as below.
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/AuthenticationError.png" alt="Authentication Error Alert" width="600" height="600">
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/AuthenticationError.png" alt="Authentication Error Alert" width="800" height="600">
 
 2. ## **Homepage**
 
 ### `Design`
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Scoreboard.png" alt="Scoreboard Page" width="600" height="600">
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Scoreboard.png" alt="Scoreboard Page" width="800" height="600">
 
 As shown in the above screenshot, the scoreboard page has a table which has pagination and the search feature enabled.
 
@@ -58,7 +58,7 @@ As shown in the above screenshot, the scoreboard page has a table which has pagi
 
 ### `Design`
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Team.png" alt="Create/View Team Page" width="600" height="600">
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Team.png" alt="Create/View Team Page" width="800" height="600">
 
 As shown in the above screenshot, the Create/View page has a table to display the teams. The table has pagination and the search feature enabled.
 
@@ -83,7 +83,7 @@ As shown in the above screenshot, the Create/View page has a table to display th
 
 ### `Design`
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Examiners.png" alt="Create/View Examiners Page" width="600" height="600">
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Examiners.png" alt="Create/View Examiners Page" width="800" height="600">
 
 As shown in the above screenshot, the Create/View page has a table to display the teams. The table has pagination and the search feature enabled.
 
