@@ -102,3 +102,18 @@ As shown in the above screenshot, the Create/View page has a table to display th
 > * Errors thrown by the server are handled.
 > * The admin is required to add the examiner first name, last name, email and password to create an examiner.
 > * Every row has a Get QR Code option. Clicking on the get Qr code displays the QR code for the particular examiner as shown in the screenshot above.
+
+5. ## **Extras**
+
+### `Cookies`
+
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Cookie.png" alt="Cookie" width="800" height="600">
+
+The above screenshot shows the token is saved in the form of a cookie which is used for validation when loading the webpage.
+
+### `Token Expiry`
+
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Cookie.png" alt="Cookie" width="800" height="600">
+
+The above screenshot shows the alert message that comes from the server when the token is expired.
+
