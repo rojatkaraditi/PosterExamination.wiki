@@ -1,5 +1,11 @@
 # Note:- The mobile app is only used by poster examiners.<br>
 
+The App consist of 4 screens
+- [Login Page](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application/_edit#login-page)
+- [QR-code Scanner](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application/_edit#qr-code-scanner)
+- [Teams Score Activity](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application/_edit#teams-score-activity)
+- [Questions Activity](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application/_edit#questions-activity)
+
 ## `Login page`
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Login_screen.jpg" alt="pLogin Page" width="210" height="430">
@@ -18,7 +24,7 @@ This text is then sent to API for Authentication. If Authenticated then Server w
 
      Errors               =>                App response
 1. If wrong email is provided =>no such user found
-2. If wrong password is provided => username or password incorrect 
+2. If the wrong password is provided => username or password incorrect 
 (as combination didn't match)
 3. If other then examiner someone tries to login => other than examiner no one is allowed in App
 4. Expired Examiner Qr-code is scanned => QR-code expired
