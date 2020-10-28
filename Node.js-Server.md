@@ -208,7 +208,7 @@ Each question object store the following data in the questions array:
 All information about the questions used to evaluate a team is present on the server. A json file holding the list of all questions is stored on the server. This json file data is itself used to return the questions to the examiners. Each question item in the json file stores the following information:
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QuestionsServer.png" width="1000" height="500"><br>
-[Database schema](https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QuestionsServer.png)
+[Server Data schema](https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QuestionsServer.png)
 
 - id: Unique ID of the question
 - question: The text of the question used for evaluation
