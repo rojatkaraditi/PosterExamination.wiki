@@ -1,6 +1,6 @@
 # Note:- The mobile app is only used by poster examiners.<br>
 
-## Login page
+## `Login page`
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Login_screen.jpg" alt="pLogin Page" width="210" height="430">
 
@@ -24,7 +24,7 @@ This text is then sent to API for Authentication. If Authenticated then Server w
 4. Expired Examiner Qr-code is scanned => QR-code expired
 5. IF Team QR-code is used for Login => only examiner can use this login method
 
-## QR-code Scanner
+## `QR-code Scanner`
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QR-code_scanner.jpg" alt="pLogin Page" width="210" height="430">
 
@@ -36,7 +36,7 @@ This Activity has a timer of 30 seconds if in 30 Seconds Camera is not pointed t
 "BarcodeScanner" is configured to only search for QR-code, hence it will not extract data from any other type of Barcode(like 1D barcode).<br>
 
 
-## Teams Score Activity
+## `Teams Score Activity`
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Team_list_activity.jpg" alt="pLogin Page" width="210" height="430">
 
@@ -51,7 +51,7 @@ Using team token App request server for team information, if such team is presen
 1. While fetching the all team detail or a single team detail and session expired => Session Expired (and will move to login activity)
 2. Scanning QR-Code other than Team QR-Code => no such team found.
 
-## Questions Activity
+## `Questions Activity`
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Question_activity.jpg" alt="pLogin Page" width="210" height="430">
 
