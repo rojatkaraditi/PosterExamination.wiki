@@ -2,8 +2,8 @@
 
 The App consist of 4 screens
 - [Login Page](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application#login-page)
-- [QR-code Scanner](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application/_edit#qr-code-scanner)
-- [Teams Score Activity](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application/_edit#teams-score-activity)
+- [QR-code Scanner](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application#qr-code-scanner)
+- [Teams Score Activity](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application#teams-score-activity)
 - [Questions Activity](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application#questions-activity)
 
 ## `Login page`
