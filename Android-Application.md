@@ -1,9 +1,9 @@
 # Note:- The mobile app is only used by poster examiners.<br>
 
 ## Login page
-/////
-add image of login page 
-/////<br>
+
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Login_screen.jpg" alt="pLogin Page" width="210" height="430">
+
 The app provides authentication, using an email-id and password and QR-code login mechanism.<br>
 clicking on "Login with Password" will animate and show Text Input for email and password and a login button.<br>
 pressing the back button will animate back to two options of "login with password" and "login with QR-code" <br>
@@ -11,9 +11,6 @@ Examiners can login providing email and password, pressing "LOGIN" button will f
 if not empty then it will request API for login. API will return a "Token" which will be further used for API requests.<br>
 > Note: without token server will not provide any data
 
-/////
-add gif for qr code scanner
-/////
 Pressing Login with QR-code will open a QR-code scanner which will return text from QR-Code.<br>
 This text is then sent to API for Authentication. If Authenticated then Server will send the same "Token" which will be further used for API requests.
 
@@ -28,9 +25,9 @@ This text is then sent to API for Authentication. If Authenticated then Server w
 5. IF Team QR-code is used for Login => only examiner can use this login method
 
 ## QR-code Scanner
-/////
-add QR-code Scanner page 
-/////<br>
+
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QR-code_scanner.jpg" alt="pLogin Page" width="210" height="430">
+
 This Activity uses [CameraX](https://developer.android.com/training/camerax) library and shows a preview of the camera. (i.e. what camera can see currently)<br>
 Activity also uses [BarcodeScanner](https://developers.google.com/ml-kit/vision/barcode-scanning/android) from "ML kit" to scan the QR-code.<br>
 Using CameraX's image analysis feature passing Frame by Frame from the camera to "BarcodeScanner" for data extraction. <br> 
@@ -40,9 +37,9 @@ This Activity has a timer of 30 seconds if in 30 Seconds Camera is not pointed t
 
 
 ## Teams Score Activity
-/////
-add Teams Score Activity page 
-/////<br>
+
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Team_list_activity.jpg" alt="pLogin Page" width="210" height="430">
+
 This activity fetch teams data and show teams name and their average scores from height scoring team to lowest one.<br>
 This activity has a logout button at top right corner.<br>
 This activity has a button "EVALUATE A TEAM" using which the examiner can scan a QR-Code of a team and give his feedback(score).<br>
@@ -55,9 +52,9 @@ Using team token App request server for team information, if such team is presen
 2. Scanning QR-Code other than Team QR-Code => no such team found.
 
 ## Questions Activity
-/////
-add Questions Activity page 
-/////<br>
+
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Question_activity.jpg" alt="pLogin Page" width="210" height="430">
+
 This activity provides Examiner Questions and options [Poor, Fair, Good, Very Good, Superior].<br>
 which scores team from 0 to 4, where poor is 0 and superior is 4.<br>
 After clicking on any option Examiner can change the and whenever he wants.<br>
