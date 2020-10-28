@@ -117,3 +117,19 @@ The above screenshot shows the token is saved in the form of a cookie which is u
 
 The above screenshot shows the alert message that comes from the server when the token is expired.
 
+6. ## **Endpoints**
+
+1. ### **/homepage**
+
+> * Takes to the scoreboard page which is explained in the second section.
+> * Before this page is loaded a middleware is called which checks for the token expiry. If the token is not expired then the middleware is passed and the admin moved to this homepage page.
+
+2. ### **/teams**
+
+> * Takes to the teams page which is explained in the third section.
+> * Before this page is loaded a middleware is called which checks for the token expiry. If the token is not expired then the middleware is passed and the admin moved to this teams page.
+
+3.. ### **/examiners**
+
+> * Takes to the examiners page which is explained in the fourth section.
+> * Before this page is loaded a middleware is called which checks for the token expiry. If the token is not expired then the middleware is passed and the admin moved to this examiners page.
