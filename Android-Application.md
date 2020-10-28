@@ -7,8 +7,9 @@ The App consist of 4 screens
 - [Questions Activity](https://github.com/rojatkaraditi/PosterExamination/wiki/Android-Application#questions-activity)
 
 ## `Login page`
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/login.gif" alt="pLogin Page" width="210" height="430">
+<br>
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Login_screen.jpg" alt="pLogin Page" width="210" height="430">
 
 The app provides authentication, using an email-id and password and QR-code login mechanism.<br>
 clicking on "Login with Password" will animate and show Text Input for email and password and a login button.<br>
@@ -32,7 +33,7 @@ This text is then sent to API for Authentication. If Authenticated then Server w
 
 ## `QR-code Scanner`
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QR-code_scanner.jpg" alt="pLogin Page" width="210" height="430">
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/QR-Code_login.gif" alt="pLogin Page" width="210" height="430">
 
 This Activity uses [CameraX](https://developer.android.com/training/camerax) library and shows a preview of the camera. (i.e. what camera can see currently)<br>
 Activity also uses [BarcodeScanner](https://developers.google.com/ml-kit/vision/barcode-scanning/android) from "ML kit" to scan the QR-code.<br>
@@ -60,6 +61,9 @@ Using team token App request server for team information, if such team is presen
 ## `Questions Activity`
 
 <img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Question_activity.jpg" alt="pLogin Page" width="210" height="430">
+
+<video src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Evaluation Video.mp4" poster="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Question_activity.jpg" width="210" height="430" controls preload></video>
+
 
 This activity provides Examiner Questions and options [Poor, Fair, Good, Very Good, Superior].<br>
 which scores team from 0 to 4, where poor is 0 and superior is 4.<br>
